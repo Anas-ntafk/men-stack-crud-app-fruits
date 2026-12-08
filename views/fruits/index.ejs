@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/style.css">
+    <title>All Fruits </title>
+</head>
+<body>
+    <%- include('../partials/nav.ejs') %>
+    <h1>All Fruits</h1>
+
+   <% if (fruits.length === 0) { %>
+  <p>No fruits yet. <a href="/fruits/new">Add your first fruit!</a></p>
+<% } %>
+
+
+    <% fruits.forEach((fruit) => { %>
+        
+        <article class="fruit-card">
+           
+            <img src="<%= fruit.image %>" alt="<%= fruit.name %>">
+             <a href="/fruits/<%= fruit._id %>"<%= fruit.name %>>
+            <h2> <%= fruit.name %> </h2>
+            </a>
+            <p><%= fruit.id %></p>
+            
+        </article>
+    <% }) %>
+
+   
+</body>
+</html>

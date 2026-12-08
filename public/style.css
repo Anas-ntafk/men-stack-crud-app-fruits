@@ -32,3 +32,44 @@ img {
   height: 320px;
   object-fit: cover;
 }
+
+form {
+  display: grid;
+  gap: 12px;
+  max-width: 420px;
+}
+
+input[type="text"], input[type="url"], button {
+  font: inherit;
+  padding: 10px;
+  border: 1px solid #cad8c6;
+  border-radius: 6px;
+}
+
+button {
+  background: #28613d;
+  color: white;
+  cursor: pointer;
+}
+.fruit-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 16px;
+}
+
+.fruit-card {
+  background: white;
+  padding: 12px;
+  border-radius: 12px;
+}
+
+.fruit-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+.fruit-photo {
+  width: 360px;
+  height: 260px;
+  object-fit: cover;
+}
